@@ -1,5 +1,5 @@
 # 💫 About Me:
-i am Emrullah i am 17 years old i do software engineering.<br>in the 2 years that i am doing this study i have learnt a lot of languages.<br>
+i am Emrullah i am 18 years old i do software engineering.<br>in the 2 years that i am doing this study i have learnt a lot of languages.<br>
 
 
 # 💻 Tech Stack:
